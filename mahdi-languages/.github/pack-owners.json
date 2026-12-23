@@ -1,0 +1,54 @@
+{
+  "about": "Who can publish updates to a pack without a maintainer's review (GitHub usernames). When a pack is first published, its authors at that moment (its creators) are added here automatically; after that this file only changes by hand. Later contributors are credited in the pack's \"authors\" but get no rights from it. To give someone rights to a pack, or take them away, edit this file.",
+  "owners": {
+    "ar": [
+      "AbdulAziz-Hatem"
+    ],
+    "az": [
+      "ferhadnecef"
+    ],
+    "bn": [
+      "mthtamim"
+    ],
+    "de": [
+      "Vitjao777",
+      "copilot"
+    ],
+    "en-pirate-test": [
+      "Santoshkurmi"
+    ],
+    "es": [
+      "HaggiTlahuisca"
+    ],
+    "hi": [],
+    "id": [
+      "Noirero"
+    ],
+    "it": [
+      "mirkoprx"
+    ],
+    "ne": [],
+    "pl": [
+      "ShadowUSM"
+    ],
+    "pt-br": [
+      "Coding-BR"
+    ],
+    "ru": [
+      "Selyrith"
+    ],
+    "th": [
+      "pigotja"
+    ],
+    "turkish": [
+      "muazzezwq"
+    ],
+    "vi": [
+      "anhthao121",
+      "huyzxr"
+    ],
+    "zh-hans": [
+      "Zmin2003"
+    ]
+  }
+}

@@ -1,0 +1,493 @@
+{
+  "format": "antigem-language-index",
+  "format_version": 1,
+  "repository": "Santoshkurmi/antigem_languages",
+  "english": {
+    "texts": 11363,
+    "sha256": "e559e5d74fd9cb814aa2a479a5583c7a2f9ef25b9212691a69074eb74b2b3365"
+  },
+  "languages": [
+    {
+      "id": "ar",
+      "code": "ar",
+      "name": "Arabic",
+      "native_name": "العربية",
+      "variant": "",
+      "rtl": true,
+      "description": "Complete Arabic (العربية) translation for MAHDI, covering all UI texts with unified terminology, RTL punctuation («» & ←), and disambiguation diacritics. Translated with AI assistance and reviewed by AbdulAziz-Hatem.",
+      "authors": [
+        {
+          "name": "AbdulAziz-Hatem",
+          "github": "AbdulAziz-Hatem",
+          "role": "Translation & Review"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.7",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/ar/ar.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1876460,
+      "sha256": "3648e948bea5f0e0c9057d70eba3ddd9e78303c2cd6a234242dd0dfdc058613a"
+    },
+    {
+      "id": "az",
+      "code": "az",
+      "name": "Azerbaijani",
+      "native_name": "Azərbaycan",
+      "variant": "",
+      "rtl": false,
+      "description": "Azerbaijani (Azərbaycan) translation for MAHDI.",
+      "authors": [
+        {
+          "name": "fn",
+          "github": "ferhadnecef",
+          "role": "Translation"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.7",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/az/az.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1675171,
+      "sha256": "5eb5f1f18e2bde4cde8f51f0be2ac28889a396f0b81e039c48d43a0adfc34384"
+    },
+    {
+      "id": "bn",
+      "code": "bn",
+      "name": "Bengali",
+      "native_name": "বাংলা",
+      "variant": "",
+      "rtl": false,
+      "description": "পুরো অ্যাপের জন্য স্বাভাবিক বাংলা অনুবাদ — অর্থ অনুযায়ী করা, আক্ষরিক নয়।",
+      "authors": [
+        {
+          "name": "MD Tamim Hasan Akando",
+          "github": "mthtamim",
+          "role": "Translation"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.4",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/bn/bn.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 2160904,
+      "sha256": "78f69a1cf08ab74bfdc7d65c45927a27b47fa3f82066683c14d96ff5df336233"
+    },
+    {
+      "id": "zh-hans",
+      "code": "zh-Hans",
+      "name": "Chinese (Simplified)",
+      "native_name": "简体中文",
+      "variant": "",
+      "rtl": false,
+      "description": "Complete Simplified Chinese (简体中文) translation for MAHDI, covering all UI texts. Translated with AI assistance and reviewed by Zmin.",
+      "authors": [
+        {
+          "name": "Zmin",
+          "github": "Zmin2003",
+          "role": "Translation"
+        }
+      ],
+      "based_on": "",
+      "app_version": "3.0.0-beta.2",
+      "translated": 11354,
+      "outdated": 473,
+      "total": 11363,
+      "path": "languages/zh-Hans/zh-hans.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1780492,
+      "sha256": "6384d78b04fb86751f9c9d6cc393e0ebf13041587621cfe162f2338667fe3dca"
+    },
+    {
+      "id": "de",
+      "code": "de",
+      "name": "German",
+      "native_name": "Deutsch",
+      "variant": "",
+      "rtl": false,
+      "description": "Deutsches Sprachpaket für MAHDI. Generiert aus en.json; fehlende Übersetzungen sind noch auf Englisch und müssen ergänzt werden.",
+      "authors": [
+        {
+          "name": "Viktor Olenberg",
+          "github": "Vitjao777",
+          "role": "Translation"
+        },
+        {
+          "name": "GitHub Copilot",
+          "github": "copilot",
+          "role": "AI"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.5",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/de/de.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1560387,
+      "sha256": "562c6a0fe6e34e8efbc19729f3c1692490c6a4d4c2f814af9574a4c36ff4ae4c"
+    },
+    {
+      "id": "hi",
+      "code": "hi",
+      "name": "Hindi",
+      "native_name": "हिन्दी",
+      "variant": "",
+      "rtl": false,
+      "description": "Hindi for the whole app, translated with AI (Claude). Not yet reviewed by a native speaker, so some texts may be wrong or sound unnatural: please report them or send a better version.",
+      "authors": [
+        {
+          "name": "MAHDI AI",
+          "role": "AI translation, not reviewed"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.6-beta.3",
+      "translated": 9219,
+      "outdated": 292,
+      "total": 11363,
+      "path": "languages/hi/hi.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1791251,
+      "sha256": "587a4319f16880cd4aa922ba6be284dbbbf14a6878fa8b5e7cda20992e72b11f"
+    },
+    {
+      "id": "id",
+      "code": "id",
+      "name": "Indonesian",
+      "native_name": "Bahasa Indonesia",
+      "variant": "",
+      "rtl": false,
+      "description": "Lokalisasi Bahasa Indonesia v4 untuk MAHDI 2.0.9-beta.4. Terjemahan dan penyempurnaan dibantu AI.",
+      "authors": [
+        {
+          "name": "Neryou",
+          "github": "Noirero",
+          "role": "Lokalisasi"
+        }
+      ],
+      "based_on": "",
+      "app_version": "3.0.0-beta.1",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/id/id.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1807655,
+      "sha256": "bc3cbcd578219bb62524e189937147f257e7727be9c9c394975ecfb836df20f9"
+    },
+    {
+      "id": "it",
+      "code": "it",
+      "name": "Italian",
+      "native_name": "Italiano",
+      "variant": "",
+      "rtl": false,
+      "description": "Traduzione completa dell interfaccia di MAHDI in italiano.",
+      "authors": [
+        {
+          "name": "suka"
+        },
+        {
+          "name": "Traduzione lingua italiana"
+        },
+        {
+          "name": "mirkoprx",
+          "github": "mirkoprx"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 10907,
+      "outdated": 329,
+      "total": 11363,
+      "path": "languages/it/it.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1549390,
+      "sha256": "4b0d985b9473017d47cc4ee03686bf9d3db5997af27eea2dae4fd66ad1751076"
+    },
+    {
+      "id": "ne",
+      "code": "ne",
+      "name": "Nepali",
+      "native_name": "नेपाली",
+      "variant": "",
+      "rtl": false,
+      "description": "Nepali for the whole app, translated with AI (Claude). Not yet reviewed by a native speaker, so some texts may be wrong or sound unnatural: please report them or send a better version.",
+      "authors": [
+        {
+          "name": "MAHDI AI",
+          "role": "AI translation, not reviewed"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.6-beta.3",
+      "translated": 9219,
+      "outdated": 292,
+      "total": 11363,
+      "path": "languages/ne/ne.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1821374,
+      "sha256": "85f47d5a645a68d53a1cf41b08710f002ca06c0b71b18e0cec9553028e4e6848"
+    },
+    {
+      "id": "en-pirate-test",
+      "code": "en",
+      "name": "Pirate English (TEST)",
+      "native_name": "Pirate Speak",
+      "variant": "Test only, not for use",
+      "rtl": false,
+      "description": "TEST PACK, not a real translation. It's here to try downloading, updating and removing languages, so please don't use it for real. Every text is silly pirate speak made by swapping words. Arr!",
+      "authors": [
+        {
+          "name": "MAHDI",
+          "github": "Santoshkurmi",
+          "role": "Test pack"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.5-beta.5",
+      "translated": 4779,
+      "outdated": 204,
+      "total": 11363,
+      "path": "languages/en/en-pirate-test.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 777386,
+      "sha256": "ddc750390c7e2ab2f314af6faa609077c1c0657f9f6ace2f23e9e15c377c3d4a"
+    },
+    {
+      "id": "pl",
+      "code": "pl",
+      "name": "Polish",
+      "native_name": "Polski",
+      "variant": "",
+      "rtl": false,
+      "description": "Pełne polskie tłumaczenie interfejsu MAHDI — zwięzłe, naturalne sformułowania w standardowym stylu aplikacji. Przetłumaczone z pomocą AI.",
+      "authors": [
+        {
+          "name": "MAHDI AI",
+          "role": "AI"
+        },
+        {
+          "name": "BM"
+        },
+        {
+          "name": "ShadowUSM",
+          "github": "ShadowUSM"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.7",
+      "translated": 10968,
+      "outdated": 338,
+      "total": 11363,
+      "path": "languages/pl/pl.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1601717,
+      "sha256": "a57fcdce391747c8bc052923c64719202aecc2506710cbcf7eccf66f24f5f864"
+    },
+    {
+      "id": "pt-br",
+      "code": "pt-BR",
+      "name": "Portuguese (Brazil)",
+      "native_name": "Português (Brasil)",
+      "variant": "",
+      "rtl": false,
+      "description": "Brazilian Portuguese. Machine-translated with OPUS-MT and reviewed with AI assistance. Independent native-speaker review is pending.",
+      "authors": [
+        {
+          "name": "OPUS-MT / University of Helsinki",
+          "url": "https://huggingface.co/Helsinki-NLP/opus-mt-tc-big-en-pt",
+          "role": "Machine translation"
+        },
+        {
+          "name": "Coding-BR",
+          "github": "Coding-BR",
+          "role": "Submission"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.7",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/pt-BR/pt-br.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1641539,
+      "sha256": "5872807ba4a9ea80d0e5bfdf59bea2bd613dba3cebd24c3508dfe18fc96aff93"
+    },
+    {
+      "id": "ru",
+      "code": "ru",
+      "name": "Russian",
+      "native_name": "Русский",
+      "variant": "",
+      "rtl": false,
+      "description": "Complete Russian (Русский) translation for MAHDI, covering all UI texts. Translated by kuprizzz.",
+      "authors": [
+        {
+          "name": "kuprizzz",
+          "github": "Selyrith",
+          "role": "Translation"
+        },
+        {
+          "name": "fn",
+          "github": "ferhadnecef",
+          "role": "Translation"
+        },
+        {
+          "name": "fn ferhadnecef translate"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9-beta.7",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/ru/ru.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1967529,
+      "sha256": "cf1eae69193828ffc59e4c48b9a74ff6aaab6acdcf27e159b08c3b931e608646"
+    },
+    {
+      "id": "es",
+      "code": "es",
+      "name": "Spanish",
+      "native_name": "Español",
+      "variant": "",
+      "rtl": false,
+      "description": "Traducción completa al español para MAHDI, cubre la totalidad de los textos. Traducido con IA, revisado por un humano",
+      "authors": [
+        {
+          "name": "Haggy Tlahuisca",
+          "github": "HaggiTlahuisca",
+          "role": "Revisor"
+        }
+      ],
+      "based_on": "",
+      "app_version": "3.0.0-alpha.2",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/es/es.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1795860,
+      "sha256": "0e3e5c1a2df08ddf5a6bc47eb27edeecd470c93026ecda705129d58bb98dea41"
+    },
+    {
+      "id": "th",
+      "code": "th",
+      "name": "Thai",
+      "native_name": "ไทย",
+      "variant": "",
+      "rtl": false,
+      "description": "Thai translation of MAHDI, translated with AI.",
+      "authors": [
+        {
+          "name": "pigotja",
+          "github": "pigotja"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.9",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/th/th.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 2176704,
+      "sha256": "f8e863f689084c1786be9b18e83fc8c6342586d6064ff005605e9c0d96145a4b"
+    },
+    {
+      "id": "turkish",
+      "code": "tr",
+      "name": "Turkish",
+      "native_name": "Türkçe",
+      "variant": "",
+      "rtl": false,
+      "description": "MAHDI arayüzünün Türkçe çevirisi (tam). AI ile çevrildi; ana dili konuşan biri tarafından gözden geçirilmedi.",
+      "authors": [
+        {
+          "name": "muazzezwq",
+          "github": "muazzezwq",
+          "role": "Translation"
+        }
+      ],
+      "based_on": "",
+      "app_version": "2.0.7-beta.4",
+      "translated": 10965,
+      "outdated": 337,
+      "total": 11363,
+      "path": "languages/tr/turkish.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1592838,
+      "sha256": "523eec29306f5b1ae6c12fb399bd41d538dc84e7a653e591db313c6ca52d23fd"
+    },
+    {
+      "id": "vi",
+      "code": "vi",
+      "name": "Vietnamese",
+      "native_name": "Tiếng Việt",
+      "variant": "",
+      "rtl": false,
+      "description": "Bản dịch tiếng Việt cho MAHDI",
+      "authors": [
+        {
+          "name": "MAHDI AI"
+        },
+        {
+          "name": "anhthao121",
+          "github": "anhthao121"
+        },
+        {
+          "name": "huyzxr",
+          "github": "huyzxr",
+          "role": "Translation"
+        },
+        {
+          "name": "thtuan612",
+          "github": "thtuan612"
+        },
+        {
+          "name": "I intend to add this."
+        }
+      ],
+      "based_on": "",
+      "app_version": "3.0.0-beta.4",
+      "translated": 11363,
+      "outdated": 358,
+      "total": 11363,
+      "path": "languages/vi/vi.json",
+      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "updated": "2026-12-23",
+      "size": 1989702,
+      "sha256": "2323663e43f65bccf78cd3ab599849b525d05defa7c2c6bb68826853eab7a8b0"
+    }
+  ]
+}
