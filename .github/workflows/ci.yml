@@ -78,7 +78,7 @@ jobs:
         run: |
           SDKMANAGER="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
           yes | "$SDKMANAGER" --licenses >/dev/null || true
-          "$SDKMANAGER" "platform-tools" "platforms;android-37" "build-tools;37.0.0" "ndk;27.1.12297006" "cmake;3.22.1"
+          "$SDKMANAGER" "platform-tools" "platforms;android-37.2" "platforms;android-37.0" "platforms;android-36" "build-tools;36.0.0" "build-tools;37.0.0" "ndk;27.1.12297006"
       - name: Build MAHDI debug APK
         working-directory: mahdi
         run: ./gradlew assembleDebug -PappId=ai.mahdi12 -PappName=MAHDI '-Dorg.gradle.jvmargs=-Xmx1024m -XX:+UseG1GC -Dfile.encoding=UTF-8' '-Pkotlin.daemon.jvmargs=-Xmx4096m -XX:+UseG1GC' --no-daemon --no-configuration-cache --stacktrace
