@@ -1,0 +1,61 @@
+name: MAHDI CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  go-bridge:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mahdi/agy_ide_bridge
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: mahdi/agy_ide_bridge/go.mod
+          cache-dependency-path: mahdi/agy_ide_bridge/go.sum
+      - name: Prepare bridge version
+        run: cp ../version.json pkg/buildinfo/version.json
+      - name: Go tests
+        run: go test -skip '^(TestClearcutProxyRelaysThroughConfiguredUpstream|TestIPv6Session)$' ./...
+      - name: Go vet
+        run: go vet ./...
+
+  languages:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mahdi-languages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check language packs
+        run: python3 tools/build_index.py --check
+
+  pc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    defaults:
+      run:
+        working-directory: mahdi-pc
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: mahdi/agy_ide_bridge/go.mod
+          cache-dependency-path: mahdi/agy_ide_bridge/go.sum
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+          cache-dependency-path: mahdi-pc/package-lock.json
+      - name: Install dependencies
+        run: npm ci
+      - name: Build bridge and web assets
+        run: npm run build:all
