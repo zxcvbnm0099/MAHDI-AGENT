@@ -59,3 +59,37 @@ jobs:
         run: npm ci
       - name: Build bridge and web assets
         run: npm run build:all
+
+  android:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Init required Android submodules
+        run: git submodule update --init mahdi/termux-am mahdi/termux-terminal-emulator
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: android-actions/setup-android@v3
+        with:
+          apps: |
+            platform-tools
+            platforms;android-37
+            build-tools;37.0.0
+            ndk;27.1.12297006
+            cmake;3.22.1
+      - name: Build MAHDI debug APK
+        working-directory: mahdi
+        run: ./gradlew assembleDebug -PappId=ai.mahdi12 -PappName=MAHDI '-Dorg.gradle.jvmargs=-Xmx1024m -XX:+UseG1GC -Dfile.encoding=UTF-8' '-Pkotlin.daemon.jvmargs=-Xmx4096m -XX:+UseG1GC' --no-daemon --no-configuration-cache --stacktrace
+      - name: Verify APK identity
+        run: |
+          APK=$(find mahdi/app/build/outputs/apk/debug -name '*.apk' -type f | head -n 1)
+          "$ANDROID_HOME/build-tools/37.0.0/aapt" dump badging "$APK" | grep -E "^package:|^application-label:"
+          "$ANDROID_HOME/build-tools/37.0.0/aapt" dump badging "$APK" | grep -q "package: name='ai.mahdi12'"
+      - name: Upload MAHDI APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: MAHDI-debug-apk
+          path: mahdi/app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
