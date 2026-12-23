@@ -4,7 +4,7 @@
   "repository": "Santoshkurmi/antigem_languages",
   "english": {
     "texts": 11363,
-    "sha256": "e559e5d74fd9cb814aa2a479a5583c7a2f9ef25b9212691a69074eb74b2b3365"
+    "sha256": "9864868e67ab38c2a7fadad4190f906aded76aa48bcce717232e853c5e7b455d"
   },
   "languages": [
     {
@@ -28,10 +28,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/ar/ar.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1876460,
-      "sha256": "3648e948bea5f0e0c9057d70eba3ddd9e78303c2cd6a234242dd0dfdc058613a"
+      "sha256": "aca67ece65e9b48f92271158ff2857a20a5a0c65ce1233591a6c6dde268ae6b9"
     },
     {
       "id": "az",
@@ -54,10 +54,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/az/az.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1675171,
-      "sha256": "5eb5f1f18e2bde4cde8f51f0be2ac28889a396f0b81e039c48d43a0adfc34384"
+      "sha256": "c183c4f0511d348131d0dc8962e3829844dafb90b1f288a7991b5acc7c00316a"
     },
     {
       "id": "bn",
@@ -80,10 +80,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/bn/bn.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 2160904,
-      "sha256": "78f69a1cf08ab74bfdc7d65c45927a27b47fa3f82066683c14d96ff5df336233"
+      "sha256": "855643546e9e1d8c4db1cd23b59dd12055157c02dbd32257b5130ad9aba3e9a4"
     },
     {
       "id": "zh-hans",
@@ -106,10 +106,10 @@
       "outdated": 473,
       "total": 11363,
       "path": "languages/zh-Hans/zh-hans.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1780492,
-      "sha256": "6384d78b04fb86751f9c9d6cc393e0ebf13041587621cfe162f2338667fe3dca"
+      "sha256": "47ed5c2635e72e8dca224af274f400a0275eea733789ac1a4b9a3b3f2680c7eb"
     },
     {
       "id": "de",
@@ -137,10 +137,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/de/de.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1560387,
-      "sha256": "562c6a0fe6e34e8efbc19729f3c1692490c6a4d4c2f814af9574a4c36ff4ae4c"
+      "sha256": "d348c217f71c1aa278286dcf2bf63ff740352e5a88b567b4cb130eb3b78ce88b"
     },
     {
       "id": "hi",
@@ -162,10 +162,10 @@
       "outdated": 292,
       "total": 11363,
       "path": "languages/hi/hi.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1791251,
-      "sha256": "587a4319f16880cd4aa922ba6be284dbbbf14a6878fa8b5e7cda20992e72b11f"
+      "sha256": "a37785fb1b80f8cb83b838ae7bae25671740cac91a8e372ab348644492157ee9"
     },
     {
       "id": "id",
@@ -188,10 +188,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/id/id.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1807655,
-      "sha256": "bc3cbcd578219bb62524e189937147f257e7727be9c9c394975ecfb836df20f9"
+      "sha256": "d10987180e93f150b39b1a6085b2c0170faf8ebbc61bab58a7b00a9835d64323"
     },
     {
       "id": "it",
@@ -219,10 +219,10 @@
       "outdated": 329,
       "total": 11363,
       "path": "languages/it/it.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1549390,
-      "sha256": "4b0d985b9473017d47cc4ee03686bf9d3db5997af27eea2dae4fd66ad1751076"
+      "sha256": "5ac324fa5025a08ecf9b40bc62028d1000d24cc74bd2d00e1dc4e8cef6bb429e"
     },
     {
       "id": "ne",
@@ -244,10 +244,10 @@
       "outdated": 292,
       "total": 11363,
       "path": "languages/ne/ne.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1821374,
-      "sha256": "85f47d5a645a68d53a1cf41b08710f002ca06c0b71b18e0cec9553028e4e6848"
+      "sha256": "cf9288ef91f87aed29466a084381d509b7a7492a5e3cb9f1e8358374aa3db70d"
     },
     {
       "id": "en-pirate-test",
@@ -270,10 +270,10 @@
       "outdated": 204,
       "total": 11363,
       "path": "languages/en/en-pirate-test.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 777386,
-      "sha256": "ddc750390c7e2ab2f314af6faa609077c1c0657f9f6ace2f23e9e15c377c3d4a"
+      "sha256": "544ca0534fd4f4f8c5864a30122aa92b685a19011f7653801dd497a650f0992d"
     },
     {
       "id": "pl",
@@ -302,10 +302,10 @@
       "outdated": 338,
       "total": 11363,
       "path": "languages/pl/pl.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1601717,
-      "sha256": "a57fcdce391747c8bc052923c64719202aecc2506710cbcf7eccf66f24f5f864"
+      "sha256": "6c29ce3fa686920c3e85edb91384fa2cc9325c490831222bd187f9051ab69435"
     },
     {
       "id": "pt-br",
@@ -333,10 +333,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/pt-BR/pt-br.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1641539,
-      "sha256": "5872807ba4a9ea80d0e5bfdf59bea2bd613dba3cebd24c3508dfe18fc96aff93"
+      "sha256": "979887847a7367525115fac8cbaedcbc26078d8c10d0a6f8b29801a5f4b18c21"
     },
     {
       "id": "ru",
@@ -367,10 +367,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/ru/ru.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1967529,
-      "sha256": "cf1eae69193828ffc59e4c48b9a74ff6aaab6acdcf27e159b08c3b931e608646"
+      "sha256": "d6e756b5c231a4e8a9c20bbb13a846f1cd32f77563056721e4e4d49129f8c97d"
     },
     {
       "id": "es",
@@ -393,10 +393,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/es/es.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1795860,
-      "sha256": "0e3e5c1a2df08ddf5a6bc47eb27edeecd470c93026ecda705129d58bb98dea41"
+      "sha256": "d7509d5d35c5526b65bb771f79490eacdb43178f1fef0271e12b55049bb75314"
     },
     {
       "id": "th",
@@ -418,10 +418,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/th/th.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 2176704,
-      "sha256": "f8e863f689084c1786be9b18e83fc8c6342586d6064ff005605e9c0d96145a4b"
+      "sha256": "c6e9261641efa08bef5caefb912f7674631c082120dd740e8887fdc956714f51"
     },
     {
       "id": "turkish",
@@ -444,10 +444,10 @@
       "outdated": 337,
       "total": 11363,
       "path": "languages/tr/turkish.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1592838,
-      "sha256": "523eec29306f5b1ae6c12fb399bd41d538dc84e7a653e591db313c6ca52d23fd"
+      "sha256": "6ba21bab87c2b92253355d173744f8a566b916653b51b719656f10056541f49d"
     },
     {
       "id": "vi",
@@ -484,10 +484,10 @@
       "outdated": 358,
       "total": 11363,
       "path": "languages/vi/vi.json",
-      "commit": "d7f527e3b7e1dd85ecffa38b930d129f66db95cb",
+      "commit": "c454454811ae6ab856064709419e3e94f1903017",
       "updated": "2026-12-23",
       "size": 1989702,
-      "sha256": "2323663e43f65bccf78cd3ab599849b525d05defa7c2c6bb68826853eab7a8b0"
+      "sha256": "8717779b665f5f66f924bf9956541d36d5c78489f5d6094d1459b68d69af983d"
     }
   ]
 }

@@ -197,7 +197,7 @@ class MAHDIDocumentsProvider : DocumentsProvider() {
         /** A file or folder name the picker asked for, made safe; files get the extension of their type when missing. */
         private fun cleanName(displayName: String?, mime: String): String {
             var name = (displayName ?: "").replace('/', '_').replace('\u0000', '_').trim()
-            if (name.isEmpty() || name == "." || name == "..") name = if (mime == Document.MIME_TYPE_DIR) L.files.MAHDIDocumentsProvider.newFolder else L.files.MAHDIDocumentsProvider.untitled
+            if (name.isEmpty() || name == "." || name == "..") name = if (mime == Document.MIME_TYPE_DIR) L.files.mahdiDocumentsProvider.newFolder else L.files.mahdiDocumentsProvider.untitled
             if (mime != Document.MIME_TYPE_DIR && mime != "application/octet-stream") {
                 val ext = MimeTypeMap.getSingleton().getExtensionFromMimeType(mime)
                 if (!ext.isNullOrEmpty() && !name.endsWith(".$ext", ignoreCase = true) && mimeOf(name) != mime) name += ".$ext"
@@ -292,7 +292,7 @@ class MAHDIDocumentsProvider : DocumentsProvider() {
                     .add(Root.COLUMN_ROOT_ID, ROOT_HOME)
                     .add(Root.COLUMN_DOCUMENT_ID, "$ROOT_HOME:")
                     .add(Root.COLUMN_TITLE, "MAHDI")
-                    .add(Root.COLUMN_SUMMARY, L.files.MAHDIDocumentsProvider.homeFolder)
+                    .add(Root.COLUMN_SUMMARY, L.files.mahdiDocumentsProvider.homeFolder)
                     .add(Root.COLUMN_FLAGS, flags)
                     .add(Root.COLUMN_ICON, icon)
                     .add(Root.COLUMN_AVAILABLE_BYTES, free)
@@ -329,7 +329,7 @@ class MAHDIDocumentsProvider : DocumentsProvider() {
             else -> {
                 val ch = chroot()
                 val path = chrootPath(id, ch)
-                if (path == ch.home) addRemoteRow(c, RemoteEntry(L.files.MAHDIDocumentsProvider.ubuntuHome, path, true, 0, 0), ch)
+                if (path == ch.home) addRemoteRow(c, RemoteEntry(L.files.mahdiDocumentsProvider.ubuntuHome, path, true, 0, 0), ch)
                 else {
                     val parent = parentOf(path)
                     val name = path.substringAfterLast('/')
@@ -725,7 +725,7 @@ class MAHDIDocumentsProvider : DocumentsProvider() {
         }
         c.newRow()
             .add(Document.COLUMN_DOCUMENT_ID, "$ROOT_HOME:$rel")
-            .add(Document.COLUMN_DISPLAY_NAME, if (isRoot) L.files.MAHDIDocumentsProvider.mahdiHome else file.name)
+            .add(Document.COLUMN_DISPLAY_NAME, if (isRoot) L.files.mahdiDocumentsProvider.mahdiHome else file.name)
             .add(Document.COLUMN_MIME_TYPE, mime)
             .add(Document.COLUMN_SIZE, if (isDir) null else file.length())
             .add(Document.COLUMN_LAST_MODIFIED, file.lastModified())
@@ -869,7 +869,7 @@ class MAHDIDocumentsProvider : DocumentsProvider() {
     private fun bridgePost(ch: Chroot, path: String, body: JSONObject): JSONObject {
         val o = execute(ch, request(ch, path).post(body.toString().toRequestBody(JSON)).build())
         if (o.has("success") && !o.optBoolean("success") && !o.has("results")) {
-            throw IllegalStateException(o.optString("error").ifBlank { L.files.MAHDIDocumentsProvider.ubuntusIdeBridgeCouldNotDo })
+            throw IllegalStateException(o.optString("error").ifBlank { L.files.mahdiDocumentsProvider.ubuntusIdeBridgeCouldNotDo })
         }
         return o
     }
@@ -1001,7 +1001,7 @@ class MAHDIDocumentsProvider : DocumentsProvider() {
             runCatching { context.contentResolver.notifyChange(DocumentsContract.buildDocumentUri(authority(context), documentId), null) }
         } catch (e: Throwable) {
             Log.w(TAG, "Saving $path into Ubuntu failed", e)
-            toast(context, L.files.MAHDIDocumentsProvider.couldNotSaveNameIntoUbuntu(path.substringAfterLast('/'), e.message ?: L.files.MAHDIDocumentsProvider.unknownError))
+            toast(context, L.files.mahdiDocumentsProvider.couldNotSaveNameIntoUbuntu(path.substringAfterLast('/'), e.message ?: L.files.mahdiDocumentsProvider.unknownError))
         } finally {
             tmp.delete()
         }

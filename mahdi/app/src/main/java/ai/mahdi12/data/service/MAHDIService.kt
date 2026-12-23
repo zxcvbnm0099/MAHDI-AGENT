@@ -294,8 +294,8 @@ open class MAHDIService : Service(), LifecycleOwner, ViewModelStoreOwner, SavedS
 
     private fun setupNotificationChannel() {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-            val name = L.service.MAHDIService.mahdiTerminalExecutionService
-            val descriptionText = L.service.MAHDIService.terminalSessionsAndBackgroundExecution
+            val name = L.service.mahdiService.mahdiTerminalExecutionService
+            val descriptionText = L.service.mahdiService.terminalSessionsAndBackgroundExecution
             val importance = NotificationManager.IMPORTANCE_LOW
             val channel = NotificationChannel(CHANNEL_ID, name, importance).apply {
                 description = descriptionText
@@ -320,7 +320,7 @@ open class MAHDIService : Service(), LifecycleOwner, ViewModelStoreOwner, SavedS
 
         val sessionText = "$currentSessionCount " + (if (currentSessionCount == 1) "session" else "sessions") +
             (if (currentRunCount > 0) " · $currentRunCount running" else "")
-        val baseText = if (wakeLockHeld) L.service.MAHDIService.sessiontextWakeLockHeld(sessionText) else sessionText
+        val baseText = if (wakeLockHeld) L.service.mahdiService.sessiontextWakeLockHeld(sessionText) else sessionText
         val notificationText = listOfNotNull(workingLine, teamsLine, baseText).joinToString(" · ")
 
         val launchIntent = Intent(this, MainActivity::class.java).apply {
@@ -357,7 +357,7 @@ open class MAHDIService : Service(), LifecycleOwner, ViewModelStoreOwner, SavedS
             this, 2, toggleWakeLockIntent,
             PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         )
-        val wakeActionTitle = if (wakeLockHeld) L.service.MAHDIService.releaseWakelock else L.service.MAHDIService.acquireWakelock
+        val wakeActionTitle = if (wakeLockHeld) L.service.mahdiService.releaseWakelock else L.service.mahdiService.acquireWakelock
         val wakeActionIcon = if (wakeLockHeld) android.R.drawable.ic_lock_idle_lock else android.R.drawable.ic_lock_lock
 
         val priority = if (wakeLockHeld) NotificationCompat.PRIORITY_HIGH else NotificationCompat.PRIORITY_LOW
@@ -370,9 +370,9 @@ open class MAHDIService : Service(), LifecycleOwner, ViewModelStoreOwner, SavedS
             .setOngoing(true)
             .setShowWhen(false)
             .setPriority(priority)
-            .addAction(android.R.drawable.ic_menu_close_clear_cancel, L.service.MAHDIService.exit, exitPendingIntent)
+            .addAction(android.R.drawable.ic_menu_close_clear_cancel, L.service.mahdiService.exit, exitPendingIntent)
             .addAction(wakeActionIcon, wakeActionTitle, wakePendingIntent)
-            .addAction(android.R.drawable.ic_menu_view, L.service.MAHDIService.float, floatPendingIntent)
+            .addAction(android.R.drawable.ic_menu_view, L.service.mahdiService.float, floatPendingIntent)
             .build()
     }
 
@@ -408,7 +408,7 @@ open class MAHDIService : Service(), LifecycleOwner, ViewModelStoreOwner, SavedS
         requestDisableBatteryOptimizations(this)
         updateNotification()
         Handler(Looper.getMainLooper()).post {
-            Toast.makeText(this@MAHDIService, L.service.MAHDIService.wakeLockActivatedFor1Hour, Toast.LENGTH_SHORT).show()
+            Toast.makeText(this@MAHDIService, L.service.mahdiService.wakeLockActivatedFor1Hour, Toast.LENGTH_SHORT).show()
         }
     }
 
@@ -439,7 +439,7 @@ open class MAHDIService : Service(), LifecycleOwner, ViewModelStoreOwner, SavedS
         updateNotification()
         Log.d(TAG, "WakeLocks released successfully")
         Handler(Looper.getMainLooper()).post {
-            Toast.makeText(this@MAHDIService, L.service.MAHDIService.wakeLockReleased, Toast.LENGTH_SHORT).show()
+            Toast.makeText(this@MAHDIService, L.service.mahdiService.wakeLockReleased, Toast.LENGTH_SHORT).show()
         }
     }
 
