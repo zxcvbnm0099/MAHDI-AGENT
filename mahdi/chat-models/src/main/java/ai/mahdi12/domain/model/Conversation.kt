@@ -3,6 +3,8 @@ package ai.mahdi12.domain.model
 import kotlinx.serialization.Serializable
 import java.util.UUID
 
+const val MAX_CUSTOM_SYSTEM_PROMPT_CHARS = 4000
+
 @Serializable
 data class Conversation(
     val id: String = UUID.randomUUID().toString(),

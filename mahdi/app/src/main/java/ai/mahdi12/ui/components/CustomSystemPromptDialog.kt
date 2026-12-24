@@ -27,6 +27,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import ai.mahdi12.data.preferences.AuthPreferences
+import ai.mahdi12.domain.model.MAX_CUSTOM_SYSTEM_PROMPT_CHARS
 import ai.mahdi12.theme.ClaudeTerracotta
 
 @Composable
@@ -169,7 +170,7 @@ Available slash commands: /goal, /schedule, /browser, /plan, /grill-me, /teamwor
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
-                            text = "Chat System Prompt",
+                            text = "MAHDI Chat System Prompt",
                             fontSize = 17.sp,
                             fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.onSurface
@@ -258,7 +259,7 @@ Available slash commands: /goal, /schedule, /browser, /plan, /grill-me, /teamwor
                     // Custom override prompt
                     OutlinedTextField(
                         value = promptText,
-                        onValueChange = { promptText = it },
+                        onValueChange = { if (it.length <= MAX_CUSTOM_SYSTEM_PROMPT_CHARS) promptText = it },
                         placeholder = {
                             Text(
                                 text = "e.g. You are an expert Android Kotlin engineer. Write clean Compose code with 0 bugs...",
@@ -279,6 +280,12 @@ Available slash commands: /goal, /schedule, /browser, /plan, /grill-me, /teamwor
                             focusedBorderColor = ClaudeTerracotta,
                             unfocusedBorderColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.2f)
                         )
+                    )
+                    Text(
+                        text = "${promptText.length}/$MAX_CUSTOM_SYSTEM_PROMPT_CHARS · Preferences only; safety rules still apply.",
+                        fontSize = 11.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.fillMaxWidth().padding(top = 4.dp)
                     )
                 }
 

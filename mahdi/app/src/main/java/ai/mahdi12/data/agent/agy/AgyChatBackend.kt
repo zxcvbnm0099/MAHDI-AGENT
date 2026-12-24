@@ -2496,7 +2496,7 @@ class AgyChatBackend(
                 deliveryStrategy = exa.language_server_pb.MessageDeliveryStrategy.MESSAGE_DELIVERY_STRATEGY_NEXT_INVOCATION,
                 clientMessageId = clientMessageId,
                 rawMedia = entry.media,
-                cloud = conv.isCloud
+                cloud = conv.isCloud, customSystemPrompt = conv.customSystemPrompt
             )
             if (res.isSuccess) {
                 expectPromptEcho(conv.id, ai.mahdi12.data.remote.services.AgyChatService.clientMsgTag(clientMessageId))
@@ -2906,7 +2906,7 @@ class AgyChatBackend(
                     hubUrl = hubUrl,
                     deliveryStrategy = deliveryStrategy,
                     clientMessageId = clientMessageId,
-                    cloud = conv.isCloud
+                    cloud = conv.isCloud, customSystemPrompt = conv.customSystemPrompt
                 )
 
                 if (sendRes.isFailure) {
@@ -2936,7 +2936,7 @@ class AgyChatBackend(
                                 hubUrl = hubUrl,
                                 deliveryStrategy = deliveryStrategy,
                                 clientMessageId = clientMessageId,
-                                cloud = conv.isCloud
+                                cloud = conv.isCloud, customSystemPrompt = conv.customSystemPrompt
                             )
                         }
                     }

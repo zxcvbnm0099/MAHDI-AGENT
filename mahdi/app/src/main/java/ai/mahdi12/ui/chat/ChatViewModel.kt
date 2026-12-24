@@ -2050,7 +2050,7 @@ class ChatViewModel(application: Application) : AndroidViewModel(application) {
 
     fun updateCustomSystemPrompt(prompt: String?) {
         val conv = _currentConversation.value ?: return
-        val updated = conv.copy(customSystemPrompt = if (prompt.isNullOrBlank()) null else prompt.trim())
+        val updated = conv.copy(customSystemPrompt = if (prompt.isNullOrBlank()) null else prompt.trim().take(ai.mahdi12.domain.model.MAX_CUSTOM_SYSTEM_PROMPT_CHARS))
         _currentConversation.value = updated
         _conversations.value = _conversations.value.map { if (it.id == updated.id) updated else it }
     }

@@ -53,6 +53,8 @@ import exa.language_server_pb.ModelOrAlias
 import exa.language_server_pb.NotifyUserConfig
 import exa.language_server_pb.PermissionInteraction
 import exa.language_server_pb.PermissionScope
+import exa.language_server_pb.PromptSection
+import exa.language_server_pb.PromptSectionCustomizationConfig
 import exa.language_server_pb.ProjectEnvironmentConfig
 import exa.language_server_pb.RunCommandToolConfig
 import exa.language_server_pb.SendUserCascadeMessageRequest
@@ -160,7 +162,8 @@ class AgyChatService {
         cloud: Boolean = false,
         // Antigravity slash commands (`/compact`, `/goal` …) as scope items: the hub runs a command only when its item
         // comes first, before any text (plain "/compact" text is just a prompt)
-        leadingItems: List<TextOrScopeItem> = emptyList()
+        leadingItems: List<TextOrScopeItem> = emptyList(),
+        customSystemPrompt: String? = null
     ): Result<Unit> = withContext(Dispatchers.IO) {
         providerError(cloud)?.let { return@withContext Result.failure(it) }
         val resolvedModelStr = resolveModelEnum(modelEnum)
@@ -209,7 +212,17 @@ class AgyChatService {
                     requested_model = if (modelProto != null) ModelOrAlias(model = modelProto) else null,
                     plan_model = if (cloud && modelProto != null) modelProto else Model.MODEL_UNSPECIFIED,
                     use_ai_credits = false,
-                    supports_latex_rendering = true
+                    supports_latex_rendering = true,
+                    prompt_section_customization_config = customSystemPrompt?.takeIf { it.isNotBlank() }?.let { prompt ->
+                        PromptSectionCustomizationConfig(
+                            append_prompt_sections = listOf(
+                                PromptSection(
+                                    title = "MAHDI Custom Instructions",
+                                    content = prompt
+                                )
+                            )
+                        )
+                    }
                 ),
                 executor_config = CascadeExecutorConfig(use_core_direct = true),
                 conversation_history_config = ConversationHistoryConfig()
