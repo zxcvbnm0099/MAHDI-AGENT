@@ -37,6 +37,9 @@ jobs:
           fi
           printf '%s' "$AGAPP_KEY" > /tmp/mahdi.agkey
           chmod 600 /tmp/mahdi.agkey
+      - name: Validate Mini Apps key
+        run: |
+          node -e "const fs=require('fs'); const k=JSON.parse(fs.readFileSync('/tmp/mahdi.agkey','utf8')); if(k.format!==1 || !k.data) process.exit(1); console.log('Mini Apps key format OK')"
       - name: Sign and verify Mini Apps
         working-directory: mahdi-mini-apps
         env:
