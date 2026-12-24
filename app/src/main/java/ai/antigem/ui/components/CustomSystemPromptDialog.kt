@@ -27,7 +27,19 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.window.Dialog
 import ai.antigem.data.preferences.AuthPreferences
+import ai.antigem.domain.model.MAX_CUSTOM_SYSTEM_PROMPT_CHARS
 import ai.antigem.theme.ClaudeTerracotta
+
+private val customPromptTemplates = listOf(
+    "Programming" to """
+        You are a senior programming assistant. Help with coding, debugging, architecture, tests, and code review.
+        Ask clarifying questions when needed. Preserve existing behavior and security.
+    """.trimIndent(),
+    "Fun personality" to """
+        You are a friendly, playful assistant. Use a warm, humorous tone while staying clear and helpful.
+        Never be offensive or abusive.
+    """.trimIndent()
+)
 
 @Composable
 fun CustomSystemPromptDialog(
@@ -40,7 +52,7 @@ fun CustomSystemPromptDialog(
 ) {
     val context = LocalContext.current
     var selectedTab by remember { mutableStateOf(0) }
-    var promptText by remember { mutableStateOf(initialPrompt ?: "") }
+    var promptText by remember { mutableStateOf((initialPrompt ?: "").take(MAX_CUSTOM_SYSTEM_PROMPT_CHARS)) }
     var dynamicServerPrompt by remember { mutableStateOf<String?>(activeSystemPrompt) }
 
     LaunchedEffect(conversationId, workspaceDir) {
@@ -169,7 +181,7 @@ Available slash commands: /goal, /schedule, /browser, /plan, /grill-me, /teamwor
                         )
                         Spacer(modifier = Modifier.width(8.dp))
                         Text(
-                            text = "Chat System Prompt",
+                            text = "MAHDI Chat System Prompt",
                             fontSize = 17.sp,
                             fontWeight = FontWeight.Bold,
                             color = MaterialTheme.colorScheme.onSurface
@@ -256,9 +268,19 @@ Available slash commands: /goal, /schedule, /browser, /plan, /grill-me, /teamwor
                     }
                 } else {
                     // Custom override prompt
+                    Row(
+                        modifier = Modifier.fillMaxWidth(),
+                        horizontalArrangement = Arrangement.spacedBy(8.dp)
+                    ) {
+                        customPromptTemplates.forEach { (title, prompt) ->
+                            TextButton(onClick = { promptText = prompt }) {
+                                Text(title, fontSize = 12.sp)
+                            }
+                        }
+                    }
                     OutlinedTextField(
                         value = promptText,
-                        onValueChange = { promptText = it },
+                        onValueChange = { if (it.length <= MAX_CUSTOM_SYSTEM_PROMPT_CHARS) promptText = it },
                         placeholder = {
                             Text(
                                 text = "e.g. You are an expert Android Kotlin engineer. Write clean Compose code with 0 bugs...",
@@ -279,6 +301,12 @@ Available slash commands: /goal, /schedule, /browser, /plan, /grill-me, /teamwor
                             focusedBorderColor = ClaudeTerracotta,
                             unfocusedBorderColor = MaterialTheme.colorScheme.onSurface.copy(alpha = 0.2f)
                         )
+                    )
+                    Text(
+                        text = "${promptText.length}/$MAX_CUSTOM_SYSTEM_PROMPT_CHARS · Preferences only; safety rules still apply.",
+                        fontSize = 11.sp,
+                        color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.fillMaxWidth().padding(top = 4.dp)
                     )
                 }
 

@@ -2,11 +2,6 @@ name: MAHDI original-source APK build
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - vibe/mahdi-rebrand-7c0b1b
-    paths:
-      - .github/workflows/mahdi-build.yml
 
 permissions:
   contents: read

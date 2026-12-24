@@ -20,7 +20,6 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
-import androidx.compose.ui.platform.LocalView
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.semantics.role
 import androidx.compose.ui.semantics.semantics
@@ -73,11 +72,7 @@ fun AndroidDevScreen(
     val busy = state.busy
 
     // Installs and first builds take minutes: keep the screen on while one runs (the manager also holds a wake lock)
-    val view = LocalView.current
-    if (LocalSettingsPresented.current) DisposableEffect(busy) {
-        view.keepScreenOn = busy
-        onDispose { view.keepScreenOn = false }
-    }
+    ai.antigem.ui.components.KeepScreenOn(LocalSettingsPresented.current && busy)
 
     val scroll = rememberScrollState()
     var confirm by remember(state.source, state.runtimePath, state.containerName, busy) { mutableStateOf<String?>(null) }
@@ -420,8 +415,8 @@ private fun TestBuildRow(f: Framework, state: AndroidDevManager.State, busy: Boo
     val running = state.task == "test-${f.key}"
     val apk = state.testApks[f.key]
     val ready = state.ready(f)
-    Box {
-        Row(Modifier.fillMaxWidth().padding(start = 12.dp, end = 4.dp, top = 6.dp, bottom = 6.dp), verticalAlignment = Alignment.CenterVertically) {
+    Column(Modifier.fillMaxWidth().padding(start = 12.dp, end = 4.dp, top = 6.dp, bottom = 6.dp)) {
+        Row(verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f)) {
                 Text(f.label, fontSize = 13.sp, fontWeight = FontWeight.Medium)
                 Text(
@@ -436,10 +431,11 @@ private fun TestBuildRow(f: Framework, state: AndroidDevManager.State, busy: Boo
             }
             if (running) {
                 CircularProgressIndicator(Modifier.padding(end = 12.dp).size(18.dp), strokeWidth = 2.dp)
-            } else {
-                if (apk != null) TextButton(onClick = { AndroidDevManager.installApk(apk) }) { Text(L.common.install, fontSize = 12.5.sp) }
-                TextButton(enabled = !busy && ready && state.filesReady, onClick = { AndroidDevManager.testBuild(f) }) { Text(if (apk != null) L.settings.androidDev.rebuild else L.settings.androidDev.build, fontSize = 12.5.sp) }
             }
+        }
+        if (!running) SettingsActions(Modifier.fillMaxWidth(), Arrangement.End) {
+            if (apk != null) TextButton(onClick = { AndroidDevManager.installApk(apk) }) { Text(L.common.install, fontSize = 12.5.sp) }
+            TextButton(enabled = !busy && ready && state.filesReady, onClick = { AndroidDevManager.testBuild(f) }) { Text(if (apk != null) L.settings.androidDev.rebuild else L.settings.androidDev.build, fontSize = 12.5.sp) }
         }
     }
 }

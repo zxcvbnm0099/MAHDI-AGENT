@@ -768,13 +768,6 @@ class AgyChatBackend(
     private val _activeInstances = MutableStateFlow<List<ai.antigem.data.remote.AgyActiveInstance>>(emptyList())
     val activeInstances: StateFlow<List<ai.antigem.data.remote.AgyActiveInstance>> = _activeInstances.asStateFlow()
 
-    val isAnyGenerationOrTaskActive: StateFlow<Boolean> = combine(
-        _activeInstances,
-        _conversations
-    ) { instances, convs ->
-        instances.isNotEmpty() || convs.any { it.isRunning || it.notFullyIdle || it.hasActivity }
-    }.stateIn(backendScope, SharingStarted.WhileSubscribed(5000), false)
-
     // Conversation running & background states derived from the sidebar summary stream (_conversations) and the
     // open chat's live stream (StreamAgentStateUpdates). Both use the hub rule (`status == RUNNING`) for running,
     // and `!fullyIdle` / `hasActivity` for background work. Without a stream frame yet, the summary decides.
@@ -2496,7 +2489,7 @@ class AgyChatBackend(
                 deliveryStrategy = exa.language_server_pb.MessageDeliveryStrategy.MESSAGE_DELIVERY_STRATEGY_NEXT_INVOCATION,
                 clientMessageId = clientMessageId,
                 rawMedia = entry.media,
-                cloud = conv.isCloud
+                cloud = conv.isCloud, customSystemPrompt = conv.customSystemPrompt
             )
             if (res.isSuccess) {
                 expectPromptEcho(conv.id, ai.antigem.data.remote.services.AgyChatService.clientMsgTag(clientMessageId))
@@ -2906,7 +2899,7 @@ class AgyChatBackend(
                     hubUrl = hubUrl,
                     deliveryStrategy = deliveryStrategy,
                     clientMessageId = clientMessageId,
-                    cloud = conv.isCloud
+                    cloud = conv.isCloud, customSystemPrompt = conv.customSystemPrompt
                 )
 
                 if (sendRes.isFailure) {
@@ -2936,7 +2929,7 @@ class AgyChatBackend(
                                 hubUrl = hubUrl,
                                 deliveryStrategy = deliveryStrategy,
                                 clientMessageId = clientMessageId,
-                                cloud = conv.isCloud
+                                cloud = conv.isCloud, customSystemPrompt = conv.customSystemPrompt
                             )
                         }
                     }
