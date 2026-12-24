@@ -7,6 +7,11 @@ on:
         description: Branch to update
         required: true
         default: vibe/mahdi-rebrand-7c0b1b
+  push:
+    branches:
+      - vibe/mahdi-rebrand-7c0b1b
+    paths:
+      - .github/workflows/complete.yml
 
 permissions:
   contents: write
@@ -17,7 +22,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.branch }}
+          ref: ${{ inputs.branch || github.ref_name }}
       - uses: actions/setup-node@v4
         with:
           node-version: 20
@@ -51,7 +56,7 @@ jobs:
             exit 0
           fi
           git commit -m "Sign Mini Apps with MAHDI developer key"
-          git push origin "HEAD:${{ inputs.branch }}"
+          git push origin "HEAD:${{ inputs.branch || github.ref_name }}"
       - name: Upload signed Mini Apps
         uses: actions/upload-artifact@v4
         with:
@@ -71,7 +76,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: ${{ inputs.branch }}
+          ref: ${{ inputs.branch || github.ref_name }}
           fetch-depth: 0
       - name: Init required Android submodules
         run: git submodule update --init mahdi/termux-am mahdi/termux-terminal-emulator
