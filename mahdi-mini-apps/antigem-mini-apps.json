@@ -1,21 +1,21 @@
 {
   "name": "AntiGem mini apps",
   "format": 1,
-  "generated": "2026-11-16T11:18:45.017Z",
+  "generated": "2026-12-24T01:29:57.701Z",
   "apps": [
     {
       "path": "apps/agy-accounts",
-      "id": "com.antigem.agyaccounts",
+      "id": "com.mahdi.agyaccounts",
       "name": "Agy Accounts",
       "version": "1.0.0",
       "version_code": 1000000,
       "description": "Save your Antigravity (agy) logins and switch between them.",
       "icon": "apps/agy-accounts/icon.png",
-      "package": "dist/com.antigem.agyaccounts-1.0.0.agapp",
-      "sha256": "f36560664bdbcbcd2a1ca3429db2b8532740998e33ad9d27c2441ad38cd22078",
-      "size": 10146,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.agyaccounts-1.0.0.agapp",
+      "sha256": "cb0fb82cb6ad4c7f6adbbdc33af396478b0e1a7d88e7a28856e2362e44088923",
+      "size": 10128,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "storage": {
           "folders": [
@@ -26,21 +26,21 @@
           ]
         }
       },
-      "updated": "2026-11-16T11:18:44.925Z"
+      "updated": "2026-12-24T01:29:57.677Z"
     },
     {
       "path": "apps/devtools",
-      "id": "com.antigem.devtools",
+      "id": "com.mahdi.devtools",
       "name": "Dev Toolbox",
       "version": "1.0.0",
       "version_code": 1000000,
-      "description": "HTTP client, WebSocket tester, encoders and hashes, and AntiGem MCP tools in one place.",
+      "description": "HTTP client, WebSocket tester, encoders and hashes, and MAHDI MCP tools in one place.",
       "icon": "apps/devtools/icon.png",
-      "package": "dist/com.antigem.devtools-1.0.0.agapp",
-      "sha256": "f6c2e2552a7ba0a12131d1e24f73df2d575175b69736613f0979a5a7ba012003",
-      "size": 15127,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.devtools-1.0.0.agapp",
+      "sha256": "cda8511515b0d338847bca45247dcd0319eada21ac0f1e8db387d44670c96fcb",
+      "size": 15197,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "network": {
           "hosts": [
@@ -63,21 +63,21 @@
           }
         }
       },
-      "updated": "2026-11-12T07:27:37.514Z"
+      "updated": "2026-12-24T01:29:57.682Z"
     },
     {
       "path": "apps/explorer",
-      "id": "com.antigem.explorer",
+      "id": "com.mahdi.explorer",
       "name": "Explorer",
       "version": "1.0.0",
       "version_code": 1000000,
-      "description": "Wikipedia, dictionary, currency rates, countries and Hacker News: free APIs, no keys, through AntiGem's native network.",
+      "description": "Wikipedia, dictionary, currency rates, countries and Hacker News: free APIs, no keys, through MAHDI's native network.",
       "icon": "apps/explorer/icon.png",
-      "package": "dist/com.antigem.explorer-1.0.0.agapp",
-      "sha256": "dd6a08e02cdc85de0f24d4cfd976502f68049cd4d72f3b6dbef2b97a194d7eab",
-      "size": 21263,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.explorer-1.0.0.agapp",
+      "sha256": "5c9267e78c6e8d47d1d95b2bb8a12b08fae11cbab90e0e08cf2c16ad3361755b",
+      "size": 21294,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "network": {
           "hosts": [
@@ -95,40 +95,40 @@
         "notifications": true,
         "background": true
       },
-      "updated": "2026-11-12T07:27:37.526Z"
+      "updated": "2026-12-24T01:29:57.686Z"
     },
     {
       "path": "apps/focus",
-      "id": "com.antigem.focus",
+      "id": "com.mahdi.focus",
       "name": "Focus",
       "version": "1.0.0",
       "version_code": 1000000,
       "description": "Pomodoro focus timer: a live countdown notification with Pause and Skip, tasks, history, streaks and reminders that fire even when the app is closed.",
       "icon": "apps/focus/icon.png",
-      "package": "dist/com.antigem.focus-1.0.0.agapp",
-      "sha256": "4f16e0d5f6f546a487d4404df55ec5b7303080e970c8aec5bde63ec81d945753",
-      "size": 21852,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.focus-1.0.0.agapp",
+      "sha256": "5ebf3eca81fc6a40e9b7059f6a5787d564cade99366d3df48508293e1f7d4f0e",
+      "size": 21915,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "notifications": true,
         "background": true
       },
-      "updated": "2026-11-12T07:27:37.530Z"
+      "updated": "2026-12-24T01:29:57.689Z"
     },
     {
       "path": "apps/gallery",
-      "id": "com.antigem.gallery",
+      "id": "com.mahdi.gallery",
       "name": "Gallery",
       "version": "1.0.0",
       "version_code": 1000000,
       "description": "Browse photos and videos on your phone. Native file access per folder, thumbnails streamed natively.",
       "icon": "apps/gallery/icon.png",
-      "package": "dist/com.antigem.gallery-1.0.0.agapp",
-      "sha256": "697cb3adc0ccac0957ecc0a78369bfefb01e6108f96bd18dd715ba003a34e52b",
-      "size": 12807,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.gallery-1.0.0.agapp",
+      "sha256": "1574c002c941e356aa643a88cdd1249fcefbc68369df2d43cdd5ee4f6ba248bf",
+      "size": 12857,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "storage": {
           "folders": [
@@ -145,39 +145,39 @@
         },
         "camera": true
       },
-      "updated": "2026-11-12T07:27:37.534Z"
+      "updated": "2026-12-24T01:29:57.691Z"
     },
     {
       "path": "apps/habits",
-      "id": "com.antigem.habits",
+      "id": "com.mahdi.habits",
       "name": "Habits",
       "version": "1.0.0",
       "version_code": 1000000,
       "description": "Daily habit tracker with streaks, a 4-week history and a daily reminder.",
       "icon": "apps/habits/icon.png",
-      "package": "dist/com.antigem.habits-1.0.0.agapp",
-      "sha256": "088e543fca932cbf32a006fb5e02f87b5e48ed35fcf0ad38b377049f5dff5891",
-      "size": 15758,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.habits-1.0.0.agapp",
+      "sha256": "76f895c352afa6460a0c466d53a5de7f6d23000d399e997a81fc7ce54f50447a",
+      "size": 15827,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "notifications": true
       },
-      "updated": "2026-11-12T07:27:37.538Z"
+      "updated": "2026-12-24T01:29:57.693Z"
     },
     {
       "path": "apps/notes",
-      "id": "com.antigem.notes",
+      "id": "com.mahdi.notes",
       "name": "Pocket Notes",
       "version": "1.0.0",
       "version_code": 1000000,
       "description": "Quick markdown notes with pins, reminders, search, sharing and export to your Documents folder.",
       "icon": "apps/notes/icon.png",
-      "package": "dist/com.antigem.notes-1.0.0.agapp",
-      "sha256": "4d9a41ec9e1e930951cebb9629cbda9d265070da51dd5e0f94e74dad931a5f68",
-      "size": 16263,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.notes-1.0.0.agapp",
+      "sha256": "e5d42634360ccd63a869cb37710ea581570b84e79f3065078fa1ff81583f9610",
+      "size": 16310,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "notifications": true,
         "clipboard": true,
@@ -190,21 +190,21 @@
           ]
         }
       },
-      "updated": "2026-11-12T07:27:37.541Z"
+      "updated": "2026-12-24T01:29:57.695Z"
     },
     {
       "path": "apps/showcase",
-      "id": "com.antigem.showcase",
+      "id": "com.mahdi.showcase",
       "name": "Showcase",
       "version": "1.0.0",
       "version_code": 1000000,
       "description": "Tries every Mini Apps feature: native storage, IndexedDB, files, network, cookies, native UI, notifications, reminders, background tasks, threads, permissions, theme and console.",
       "icon": "apps/showcase/icon.png",
-      "package": "dist/com.antigem.showcase-1.0.0.agapp",
-      "sha256": "54acce9a6690f94f2af955f97ee2b5d77e71e5ccc2999e2ce92f006a1cb5213f",
-      "size": 25796,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.showcase-1.0.0.agapp",
+      "sha256": "23ada01bdf71d6f440ebd5874e4f6348e3d912119116de745ea3a032a2fad4f8",
+      "size": 25891,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "network": {
           "hosts": [
@@ -242,21 +242,21 @@
           "notes_mcp": "read"
         }
       },
-      "updated": "2026-11-12T07:27:37.549Z"
+      "updated": "2026-12-24T01:29:57.698Z"
     },
     {
       "path": "apps/weather",
-      "id": "com.antigem.weather",
+      "id": "com.mahdi.weather",
       "name": "Sky",
       "version": "1.0.0",
       "version_code": 1000000,
       "description": "Weather forecast with hourly chart, 7 days, rain alerts in the background and a morning reminder.",
       "icon": "apps/weather/icon.png",
-      "package": "dist/com.antigem.weather-1.0.0.agapp",
-      "sha256": "56969477f75c9d2cfd31e01ac2b103d44570690c8f231e9faea5cc8028e4839a",
-      "size": 13590,
-      "developer": "Santosh Kurmi",
-      "fingerprint": "57b8a7a0466f5dda67b1082e15305d5e3f3156e10ee9e9d0f7af6a505af53bed",
+      "package": "dist/com.mahdi.weather-1.0.0.agapp",
+      "sha256": "89c9ea6da045d52a4744344a5c130a4cef5a3496bbea4c3f4a0a670a5a0a7b7a",
+      "size": 13629,
+      "developer": "MAHDI",
+      "fingerprint": "1a5c6c882cf2c61726dd1bbd1cd2ee1f0b530652ecffdfc495d4983277af6651",
       "permissions": {
         "network": {
           "hosts": [
@@ -267,7 +267,7 @@
         "notifications": true,
         "background": true
       },
-      "updated": "2026-11-12T07:27:37.552Z"
+      "updated": "2026-12-24T01:29:57.699Z"
     }
   ]
 }
