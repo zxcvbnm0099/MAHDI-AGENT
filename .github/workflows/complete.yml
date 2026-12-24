@@ -100,7 +100,8 @@ jobs:
             echo "Missing RELEASE_KEYSTORE_BASE64 secret"
             exit 1
           fi
-          echo "$RELEASE_KEYSTORE_BASE64" | base64 -d > mahdi/app/release.jks
+          echo "$RELEASE_KEYSTORE_BASE64" | tr -d '[:space:]' | base64 -d > mahdi/app/release.jks
+          keytool -list -keystore mahdi/app/release.jks -storepass 123456 >/dev/null
       - name: Pin netcap assets
         working-directory: mahdi
         env:
