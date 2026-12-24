@@ -3,7 +3,7 @@ package ai.antigem.domain.model
 import kotlinx.serialization.Serializable
 import java.util.UUID
 
-const val MAX_CUSTOM_SYSTEM_PROMPT_CHARS = 4000
+const val MAX_CUSTOM_SYSTEM_PROMPT_CHARS = 10000
 
 @Serializable
 data class Conversation(
